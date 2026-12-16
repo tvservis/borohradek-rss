@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:11:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:27:13 +0000</lastBuildDate>
     <item>
       <title>V pokladně Městského úřadu Borohrádek můžete platit platební kartou</title>
       <link>https://www.mestoborohradek.cz/clanky/v-pokladne-mestskeho-uradu-borohradek-muzete-platit-platebni-kartou/</link>
@@ -1674,6 +1674,20 @@
       <description>Vánoční otevírací doba - Lékárna Borohrádek</description>
       <guid isPermaLink="false">1287a5283f329a3805c838fbacad0226c39b0400950f13dd72a2f670d4a4e86a</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Omezení provozu sběrného místa v závěru roku 2026</title>
+      <link>https://www.mestoborohradek.cz/clanky/omezeni-provozu-sberneho-mista-v-zaveru-roku-2026/</link>
+      <description>Omezení provozu sběrného místa v závěru roku 2026</description>
+      <guid isPermaLink="false">919daaa192cc53d2e7d9c0cd08e5ff854d324d4859fa6313dd2b94352648ee27</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Uzavření městské knihovny v závěru roku 2026</title>
+      <link>https://www.mestoborohradek.cz/clanky/uzavreni-mestske-knihovny-v-zaveru-roku-2026/</link>
+      <description>Uzavření městské knihovny v závěru roku 2026</description>
+      <guid isPermaLink="false">b538f638548f89672500a74c3aa4e5a285c462285c8f9fbea64783c9b37bd2bd</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
